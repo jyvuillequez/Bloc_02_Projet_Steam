@@ -17,7 +17,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # === Données volumineuses ===
-data/raw/
 *.zip
 *.7z
 *.tar
