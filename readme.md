@@ -36,7 +36,7 @@ Projet réalisé dans le cadre de la certification **RNCP Niveau 6 – Concepteu
    - Plateformes (Windows, Mac, Linux)
    - Avis positifs / négatifs
    - Langues disponibles
-   - Âge requis (required_age)
+   - Age requis (required_age)
    - Éditeur / développeur
 
 Éditeur / développeur
