@@ -71,7 +71,14 @@ Projet réalisé dans le cadre de la certification **RNCP Niveau 6 – Concepteu
 - Intégrer des données réelles de temps de jeu améliorerait l’analyse.
 - Une analyse temporelle plus fine permettrait d’étudier les cycles de vie des jeux.
 
-## 7. Organisation du projet
+## 7. Liens vers ressources Databricks 
+
+Lien notebook :
+https://dbc-f9ba1da2-4638.cloud.databricks.com/editor/notebooks/1664419214651202?o=3125588598009024
+
+Lien dashboard : https://dbc-f9ba1da2-4638.cloud.databricks.com/dashboardsv3/01f0d6b033c31d119c0792b91f2ed81c/publishedo=3125588598009024
+
+## 8. Organisation du projet
 
 ```text
 .
